@@ -1,0 +1,220 @@
+[
+  {
+    "test_name": "Root Endpoint",
+    "endpoint": "/",
+    "status": "✗ FAILED",
+    "duration_ms": 12.991905212402344,
+    "response_code": 404,
+    "error_message": "",
+    "details": {
+      "response": {
+        "error": "not found"
+      },
+      "has_docs_link": false,
+      "has_version": false
+    }
+  },
+  {
+    "test_name": "Health Check",
+    "endpoint": "/health",
+    "status": "✗ FAILED",
+    "duration_ms": 2.5441646575927734,
+    "response_code": 404,
+    "error_message": "",
+    "details": {
+      "status": null,
+      "version": null,
+      "upstream": null
+    }
+  },
+  {
+    "test_name": "OpenAPI Schema",
+    "endpoint": "/openapi.json",
+    "status": "✗ FAILED",
+    "duration_ms": 2.0732879638671875,
+    "response_code": 404,
+    "error_message": "",
+    "details": {
+      "openapi_version": null,
+      "total_paths": 0,
+      "has_info": false
+    }
+  },
+  {
+    "test_name": "API Docs",
+    "endpoint": "/docs",
+    "status": "✗ FAILED",
+    "duration_ms": 2.00653076171875,
+    "response_code": 404,
+    "error_message": "",
+    "details": {
+      "docs_available": false,
+      "content_type": "application/json"
+    }
+  },
+  {
+    "test_name": "ReDoc",
+    "endpoint": "/redoc",
+    "status": "✗ FAILED",
+    "duration_ms": 1.7158985137939453,
+    "response_code": 404,
+    "error_message": "",
+    "details": {
+      "redoc_available": false
+    }
+  },
+  {
+    "test_name": "Auto-suggest (Valid)",
+    "endpoint": "/api/auto-suggest?q=dog",
+    "status": "✗ FAILED",
+    "duration_ms": 1.9009113311767578,
+    "response_code": 404,
+    "error_message": "",
+    "details": {
+      "catalog_count": 0,
+      "has_results": false
+    }
+  },
+  {
+    "test_name": "Auto-suggest (Thai)",
+    "endpoint": "/api/auto-suggest?q=ร้านอาหาร",
+    "status": "✗ FAILED",
+    "duration_ms": 2.6671886444091797,
+    "response_code": 404,
+    "error_message": "",
+    "details": {
+      "catalog_count": 0,
+      "supports_thai": true
+    }
+  },
+  {
+    "test_name": "Auto-suggest (Empty)",
+    "endpoint": "/api/auto-suggest?q=",
+    "status": "✗ FAILED",
+    "duration_ms": 1.8978118896484375,
+    "response_code": 404,
+    "error_message": "",
+    "details": {
+      "expected_error": true,
+      "got_validation_error": false
+    }
+  },
+  {
+    "test_name": "Auto-suggest (Missing Param)",
+    "endpoint": "/api/auto-suggest",
+    "status": "✗ FAILED",
+    "duration_ms": 1.825571060180664,
+    "response_code": 404,
+    "error_message": "",
+    "details": {
+      "expected_error": true,
+      "got_validation_error": false
+    }
+  },
+  {
+    "test_name": "Business Search",
+    "endpoint": "/search/business",
+    "status": "✗ FAILED",
+    "duration_ms": 1.3704299926757812,
+    "response_code": 404,
+    "error_message": "",
+    "details": {
+      "has_url": false,
+      "has_full_url": false,
+      "has_params": false
+    }
+  },
+  {
+    "test_name": "Catalog Search",
+    "endpoint": "/search/catalog",
+    "status": "✗ FAILED",
+    "duration_ms": 1.3916492462158203,
+    "response_code": 404,
+    "error_message": "",
+    "details": {
+      "has_url": false,
+      "response_keys": [
+        "error"
+      ]
+    }
+  },
+  {
+    "test_name": "Map Search",
+    "endpoint": "/search/map",
+    "status": "✗ FAILED",
+    "duration_ms": 1.5163421630859375,
+    "response_code": 404,
+    "error_message": "",
+    "details": {
+      "has_url": false,
+      "lang_param": "th"
+    }
+  },
+  {
+    "test_name": "Notifications",
+    "endpoint": "/api/notifications",
+    "status": "✗ FAILED",
+    "duration_ms": 1.4052391052246094,
+    "response_code": 404,
+    "error_message": "",
+    "details": {
+      "has_shopping": false,
+      "has_shopping_count": false,
+      "has_sale": false,
+      "response_keys": [
+        "error"
+      ]
+    }
+  },
+  {
+    "test_name": "Advertisements (Valid)",
+    "endpoint": "/api/advertisements",
+    "status": "✗ FAILED",
+    "duration_ms": 1.4505386352539062,
+    "response_code": 404,
+    "error_message": "",
+    "details": {
+      "totallist": 0,
+      "has_ads": false,
+      "ads_count": 0
+    }
+  },
+  {
+    "test_name": "Advertisements (Missing Params)",
+    "endpoint": "/api/advertisements",
+    "status": "✗ FAILED",
+    "duration_ms": 1.4121532440185547,
+    "response_code": 404,
+    "error_message": "",
+    "details": {
+      "expected_error": true,
+      "got_validation_error": false
+    }
+  },
+  {
+    "test_name": "Invalid Endpoint",
+    "endpoint": "/api/nonexistent",
+    "status": "✓ PASSED",
+    "duration_ms": 1.2173652648925781,
+    "response_code": 404,
+    "error_message": "",
+    "details": {
+      "expected_404": true,
+      "got_404": true
+    }
+  },
+  {
+    "test_name": "Response Time",
+    "endpoint": "/health",
+    "status": "✓ PASSED",
+    "duration_ms": 6.440639495849609,
+    "response_code": 200,
+    "error_message": "",
+    "details": {
+      "avg_response_ms": 1.28,
+      "min_response_ms": 1.23,
+      "max_response_ms": 1.37,
+      "iterations": 5
+    }
+  }
+]

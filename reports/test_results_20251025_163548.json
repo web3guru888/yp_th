@@ -1,0 +1,242 @@
+[
+  {
+    "test_name": "Root Endpoint",
+    "endpoint": "/",
+    "status": "✓ PASSED",
+    "duration_ms": 16.400814056396484,
+    "response_code": 200,
+    "error_message": "",
+    "details": {
+      "response": {
+        "name": "Yellow Pages Thailand API Wrapper",
+        "version": "1.0.0",
+        "description": "FastAPI wrapper for Yellow Pages Thailand endpoints",
+        "docs": "/docs",
+        "redoc": "/redoc",
+        "openapi": "/openapi.json"
+      },
+      "has_docs_link": true,
+      "has_version": true
+    }
+  },
+  {
+    "test_name": "Health Check",
+    "endpoint": "/health",
+    "status": "✓ PASSED",
+    "duration_ms": 5.639314651489258,
+    "response_code": 200,
+    "error_message": "",
+    "details": {
+      "status": "healthy",
+      "version": "1.0.0",
+      "upstream": "https://www.yellowpages.co.th"
+    }
+  },
+  {
+    "test_name": "OpenAPI Schema",
+    "endpoint": "/openapi.json",
+    "status": "✓ PASSED",
+    "duration_ms": 13.14544677734375,
+    "response_code": 200,
+    "error_message": "",
+    "details": {
+      "openapi_version": "3.1.0",
+      "total_paths": 8,
+      "has_info": true
+    }
+  },
+  {
+    "test_name": "API Docs",
+    "endpoint": "/docs",
+    "status": "✓ PASSED",
+    "duration_ms": 2.199888229370117,
+    "response_code": 200,
+    "error_message": "",
+    "details": {
+      "docs_available": true,
+      "content_type": "text/html; charset=utf-8"
+    }
+  },
+  {
+    "test_name": "ReDoc",
+    "endpoint": "/redoc",
+    "status": "✓ PASSED",
+    "duration_ms": 2.023458480834961,
+    "response_code": 200,
+    "error_message": "",
+    "details": {
+      "redoc_available": true
+    }
+  },
+  {
+    "test_name": "Auto-suggest (Valid)",
+    "endpoint": "/api/auto-suggest?q=dog",
+    "status": "✓ PASSED",
+    "duration_ms": 217.12160110473633,
+    "response_code": 200,
+    "error_message": "",
+    "details": {
+      "catalog_count": 5,
+      "has_results": true,
+      "first_item_keys": [
+        "label",
+        "value",
+        "heading",
+        "image",
+        "index",
+        "url"
+      ],
+      "has_label": true,
+      "has_url": true,
+      "has_image": true
+    }
+  },
+  {
+    "test_name": "Auto-suggest (Thai)",
+    "endpoint": "/api/auto-suggest?q=ร้านอาหาร",
+    "status": "✓ PASSED",
+    "duration_ms": 305.8655261993408,
+    "response_code": 200,
+    "error_message": "",
+    "details": {
+      "catalog_count": 5,
+      "supports_thai": true
+    }
+  },
+  {
+    "test_name": "Auto-suggest (Empty)",
+    "endpoint": "/api/auto-suggest?q=",
+    "status": "✓ PASSED",
+    "duration_ms": 2.7208328247070312,
+    "response_code": 422,
+    "error_message": "",
+    "details": {
+      "expected_error": true,
+      "got_validation_error": true
+    }
+  },
+  {
+    "test_name": "Auto-suggest (Missing Param)",
+    "endpoint": "/api/auto-suggest",
+    "status": "✓ PASSED",
+    "duration_ms": 2.299070358276367,
+    "response_code": 422,
+    "error_message": "",
+    "details": {
+      "expected_error": true,
+      "got_validation_error": true
+    }
+  },
+  {
+    "test_name": "Business Search",
+    "endpoint": "/search/business",
+    "status": "✓ PASSED",
+    "duration_ms": 2.149820327758789,
+    "response_code": 200,
+    "error_message": "",
+    "details": {
+      "has_url": true,
+      "has_full_url": true,
+      "has_params": true
+    }
+  },
+  {
+    "test_name": "Catalog Search",
+    "endpoint": "/search/catalog",
+    "status": "✓ PASSED",
+    "duration_ms": 2.3179054260253906,
+    "response_code": 200,
+    "error_message": "",
+    "details": {
+      "has_url": true,
+      "response_keys": [
+        "message",
+        "url",
+        "params",
+        "full_url"
+      ]
+    }
+  },
+  {
+    "test_name": "Map Search",
+    "endpoint": "/search/map",
+    "status": "✓ PASSED",
+    "duration_ms": 2.3462772369384766,
+    "response_code": 200,
+    "error_message": "",
+    "details": {
+      "has_url": true,
+      "lang_param": "th"
+    }
+  },
+  {
+    "test_name": "Notifications",
+    "endpoint": "/api/notifications",
+    "status": "✓ PASSED",
+    "duration_ms": 183.92205238342285,
+    "response_code": 200,
+    "error_message": "",
+    "details": {
+      "has_shopping": true,
+      "has_shopping_count": true,
+      "has_sale": true,
+      "response_keys": [
+        "_shopping",
+        "_shopping_count",
+        "_sale",
+        "_clearSingleCookie"
+      ]
+    }
+  },
+  {
+    "test_name": "Advertisements (Valid)",
+    "endpoint": "/api/advertisements",
+    "status": "✓ PASSED",
+    "duration_ms": 188.77744674682617,
+    "response_code": 200,
+    "error_message": "",
+    "details": {
+      "totallist": 0,
+      "has_ads": true,
+      "ads_count": 0
+    }
+  },
+  {
+    "test_name": "Advertisements (Missing Params)",
+    "endpoint": "/api/advertisements",
+    "status": "✓ PASSED",
+    "duration_ms": 2.302885055541992,
+    "response_code": 422,
+    "error_message": "",
+    "details": {
+      "expected_error": true,
+      "got_validation_error": true
+    }
+  },
+  {
+    "test_name": "Invalid Endpoint",
+    "endpoint": "/api/nonexistent",
+    "status": "✓ PASSED",
+    "duration_ms": 2.0492076873779297,
+    "response_code": 404,
+    "error_message": "",
+    "details": {
+      "expected_404": true,
+      "got_404": true
+    }
+  },
+  {
+    "test_name": "Response Time",
+    "endpoint": "/health",
+    "status": "✓ PASSED",
+    "duration_ms": 9.473085403442383,
+    "response_code": 200,
+    "error_message": "",
+    "details": {
+      "avg_response_ms": 1.89,
+      "min_response_ms": 1.73,
+      "max_response_ms": 2.12,
+      "iterations": 5
+    }
+  }
+]
